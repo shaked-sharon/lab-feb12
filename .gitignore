@@ -1,0 +1,7 @@
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+lab-key
+lab-key.pub
+.terraform.lock.hcl
